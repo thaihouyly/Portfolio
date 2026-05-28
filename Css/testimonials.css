@@ -1,0 +1,33 @@
+
+#testimonials {
+    background: var(--white);
+  }
+
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.2rem;
+    margin-top: 1rem;
+  }
+
+  .testi-card {
+    background: var(--light);
+    padding: 1.5rem;
+    position: relative;
+    border-left: 4px solid var(--yellow);
+  }
+  .testi-header { display: flex; align-items: center; gap: .8rem; margin-bottom: 1rem; }
+  .testi-avatar {
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    background: var(--dark);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+    color: var(--yellow);
+    flex-shrink: 0;
+  }
+  .testi-name { font-weight: 700; font-size: .9rem; }
+  .testi-role { font-size: .75rem; color: #888; }
+  .testi-stars { color: var(--yellow); font-size: 12px; margin-bottom: .7rem; }
+  .testi-text { font-size: .82rem; line-height: 1.8; color: #555; }

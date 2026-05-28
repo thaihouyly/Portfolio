@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarita — Graphic Designer & Photographer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/Css/Portfolio.css">
+<link rel="stylesheet" href="/Css/Scroll-animations.css">
+<link rel="stylesheet" href="/Css/about.css">
+<link rel="stylesheet" href="/Css/resume.css">
+<link rel="stylesheet" href="/Css/contact.css">
+<link rel="stylesheet" href="/Css/home.css">
+<link rel="stylesheet" href="/Css/sidebar.css">
+<link rel="stylesheet" href="/Css/testimonials.css">
+
+</head>
+<body>
+
+<!-- HAMBURGER -->
+<button class="hamburger" id="ham" aria-label="Menu">
+  <span></span><span></span><span></span>
+</button>
+
+<!-- LEFT SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-avatar">
+    <div class="sidebar-avatar-placeholder">
+        <img src="/image/cus3.jpg" width="200" height="200" alt="huoyly">
+    </div>
+  </div>
+  <div class="sidebar-divider-top"></div>
+  <nav>
+    <a href="#home" class="active" data-section="home">Home</a>
+    <a href="#about" data-section="about">About Me</a>
+    <a href="#resume" data-section="resume">Resume</a>
+    <a href="#portfolio" data-section="portfolio">Portfolio</a>
+    <a href="#testimonials" data-section="testimonials">Testimonials</a>
+    <a href="#contact" data-section="contact">Contact</a>
+  </nav>
+  <div class="sidebar-divider-bottom"></div>
+</aside>
+
+<!-- RIGHT ICON NAV -->
+<nav class="right-nav" aria-label="Social links">
+  <a href="#home" title="Home">&#8962;</a>
+  <a href="#about" title="About">&#9993;</a>
+  <a href="#resume" title="Resume">&#128196;</a>
+  <a href="#portfolio" title="Portfolio">&#128247;</a>
+  <a href="#testimonials" title="Testimonials">&#9733;</a>
+  <a href="#contact" title="Contact">&#128222;</a>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main class="main">
+
+  <!-- ══ HOME ══ -->
+  <section id="home">
+    <div class="home-text reveal">
+      <p class="home-greeting">HI THERE!</p>
+      <h1 class="home-name">I'M <span>HUOYLY</span></h1>
+      <div class="home-badges">
+        <span class="badge badge-yellow">MOBLICE APP/WEB DEVELOPER</span>
+        <span class="badge badge-dark">Ready to handle your new project</span>
+      </div>
+      <p class="home-desc">
+       
+      </p>
+      <a href="#about" class="btn">More About Me</a>
+    </div>
+    <div class="home-photo-wrap reveal">
+     <div class="home-photo-wrap">
+    <img src="/image/cus3.jpg" class="home-photo" alt="Profile">
+</div>
+  </section>
+
+  <!-- ══ ABOUT ══ -->
+  <section id="about-container"></section>
+  <script>
+    fetch('./About.html')
+.then(res => res.text())
+.then(data=>{
+   document.getElementById("about-container").innerHTML=data;
+});
+  </script>
+  <!-- ══ RESUME ══ -->
+  <section id="resume-container"></section>
+    <script>
+        fetch('./Resume.html')
+.then(res => res.text())
+.then(data=>{
+   document.getElementById("resume-container").innerHTML=data;
+    
+});
+    </script>
+
+  <!-- ══ PORTFOLIO ══ -->
+  <div id="Portfolio"></div>
+    <script>
+        fetch('./Portfolio.html')
+.then(res => res.text())
+.then(data=>{
+   document.getElementById("Portfolio").innerHTML=data;
+});
+    </script>
+
+  <!-- ══ TESTIMONIALS ══ -->
+  <section id="testimonials"></section>
+    <script>
+        fetch('./Testimonials.html')
+.then(res => res.text())
+.then(data=>{
+   document.getElementById("testimonials").innerHTML=data;
+});
+    </script>
+  <!-- ══ CONTACT ══ -->
+
+  <section id="contact"></section>
+    <script>
+        fetch('./Contact.html')
+.then(res => res.text())
+.then(data=>{
+   document.getElementById("contact").innerHTML=data;
+});
+    </script>
+   
+
+</main>
+<script src="/Js/Portfolio.js"></script>
+
+</body>
+</html>
